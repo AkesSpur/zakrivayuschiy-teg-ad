@@ -1,3 +1,5 @@
 # Закрывающий тег
 
-https://github.com/AkesSpur/zakrivayuschiy-teg-ad
+Репозиторий: https://github.com/AkesSpur/zakrivayuschiy-teg-ad
+
+Сайт: https://akesspur.github.io/zakrivayuschiy-teg-ad/

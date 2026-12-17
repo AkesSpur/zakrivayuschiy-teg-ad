@@ -4,6 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Закрывающий тег</title>
+    <link rel="icon" href="./images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/apple-touch-icon.png" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
@@ -11,8 +14,290 @@
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <header class="header block">
+      <h1 class="header__title">
+        <span class="header__logo">&lt;/html&gt;</span>
+        <span class="header__subtitle">Закрывающий тег</span>
+      </h1>
+    </header>
+    <main class="content">
+      <section class="cards" aria-label="Мой путь в обучении">
+        <article class="card block">
+          <h2 class="card__title">Фритрек и нулевой спринт: Подготовка к работе</h2>
+          <div class="card__image-container">
+            <img
+              class="card__image card__image_type_freetrack"
+              src="./images/freetrack.png"
+              alt="Ноутбук с первыми строчками кода на экране под ночным небом"
+              width="640"
+              height="640"
+            />
+            <p class="card__label" aria-hidden="true">Предвкушение</p>
+          </div>
+          <div class="card__content">
+            <p class="card__text">Это было самое начало пути. На этом этапе важно было проникнуться основами и настроиться на учёбу. И, возможно, подумать, как новые знания могут повлиять на ваше будущее.</p>
+            <p class="card__text">Мне хотелось понять, получится ли у меня вообще писать код. Первые уроки шли легко, и это подкупало: казалось, что дальше всё будет так же просто. Тогда же появилась привычка заниматься по вечерам — понемногу, но каждый день.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+              <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 15" width="34" height="30" shape-rendering="crispEdges" aria-hidden="true">
+                <path class="sparks" fill="var(--animation-fill-color)" d="M1 0h1v1h-1zM8 0h1v1h-1zM15 0h1v1h-1zM0 2h1v1h-1zM16 2h1v1h-1zM0 8h1v1h-1zM16 8h1v1h-1zM4 13h1v1h-1zM12 13h1v1h-1z"/>
+                <g class="heart">
+                  <path class="main-body" fill="transparent" d="M4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM12 6h1v1h-1zM13 6h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM11 7h1v1h-1zM12 7h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM8 11h1v1h-1z"/>
+                  <path class="core" fill="transparent" d="M5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM10 7h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1z"/>
+                  <path class="contour" fill="var(--contour-color)" d="M4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM12 2h1v1h-1zM3 3h1v1h-1zM7 3h1v1h-1zM9 3h1v1h-1zM13 3h1v1h-1zM2 4h1v1h-1zM8 4h1v1h-1zM14 4h1v1h-1zM2 5h1v1h-1zM14 5h1v1h-1zM2 6h1v1h-1zM14 6h1v1h-1zM3 7h1v1h-1zM13 7h1v1h-1zM4 8h1v1h-1zM12 8h1v1h-1zM5 9h1v1h-1zM11 9h1v1h-1zM6 10h1v1h-1zM10 10h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM8 12h1v1h-1z"/>
+                </g>
+              </svg>
+              </button>
+              <button class="button card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card block">
+          <h2 class="card__title">1 спринт: Я — чистый лист</h2>
+          <div class="card__image-container">
+            <img
+              class="card__image card__image_type_blank-sheet"
+              src="./images/blank-sheet.png"
+              alt="Ноутбук с пустым белым экраном"
+              width="640"
+              height="640"
+            />
+            <p class="card__label" aria-hidden="true">Страх</p>
+          </div>
+          <div class="card__content">
+            <p class="card__text">На первых этапах мы работали со страхами и сомнениями, которые часто испытывают новички. Один из них — страх перед чистым листом. Это, конечно же, намного сложнее, чем боязнь куска бумаги. Часто за этим ощущением скрываются более глубокие вопросы: с чего начать? а вдруг будет слишком сложно? что, если я не справлюсь?</p>
+            <p class="card__text">Самым трудным был первый пустой index.html. Глаза разбегались, и было непонятно, за что браться. Помогло разбить задачу на маленькие шаги: сначала структура, потом стили, потом детали.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+              <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 15" width="34" height="30" shape-rendering="crispEdges" aria-hidden="true">
+                <path class="sparks" fill="var(--animation-fill-color)" d="M1 0h1v1h-1zM8 0h1v1h-1zM15 0h1v1h-1zM0 2h1v1h-1zM16 2h1v1h-1zM0 8h1v1h-1zM16 8h1v1h-1zM4 13h1v1h-1zM12 13h1v1h-1z"/>
+                <g class="heart">
+                  <path class="main-body" fill="transparent" d="M4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM12 6h1v1h-1zM13 6h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM11 7h1v1h-1zM12 7h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM8 11h1v1h-1z"/>
+                  <path class="core" fill="transparent" d="M5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM10 7h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1z"/>
+                  <path class="contour" fill="var(--contour-color)" d="M4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM12 2h1v1h-1zM3 3h1v1h-1zM7 3h1v1h-1zM9 3h1v1h-1zM13 3h1v1h-1zM2 4h1v1h-1zM8 4h1v1h-1zM14 4h1v1h-1zM2 5h1v1h-1zM14 5h1v1h-1zM2 6h1v1h-1zM14 6h1v1h-1zM3 7h1v1h-1zM13 7h1v1h-1zM4 8h1v1h-1zM12 8h1v1h-1zM5 9h1v1h-1zM11 9h1v1h-1zM6 10h1v1h-1zM10 10h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM8 12h1v1h-1z"/>
+                </g>
+              </svg>
+              </button>
+              <button class="button card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card block">
+          <h2 class="card__title">1 спринт: А если не получится?</h2>
+          <div class="card__image-container">
+            <img
+              class="card__image card__image_type_first-project"
+              src="./images/first-project.png"
+              alt="Красный флаг, воткнутый в землю на закате"
+              width="640"
+              height="640"
+            />
+            <p class="card__label" aria-hidden="true">Сомнения</p>
+          </div>
+          <div class="card__content">
+            <p class="card__text">Первый проект — позади! Но это всё ещё самое начало пути. Радость могла быстро померкнуть и смениться ожиданием провала. Или вы, наоборот, могли вдохновиться успехами и поверить в себя.</p>
+            <p class="card__text">Первые автотесты упали почти все сразу. Было обидно, но каждое исправление приносило маленькую победу. К концу спринта страх провала сменился любопытством: а что ещё можно улучшить?</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+              <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 15" width="34" height="30" shape-rendering="crispEdges" aria-hidden="true">
+                <path class="sparks" fill="var(--animation-fill-color)" d="M1 0h1v1h-1zM8 0h1v1h-1zM15 0h1v1h-1zM0 2h1v1h-1zM16 2h1v1h-1zM0 8h1v1h-1zM16 8h1v1h-1zM4 13h1v1h-1zM12 13h1v1h-1z"/>
+                <g class="heart">
+                  <path class="main-body" fill="transparent" d="M4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM12 6h1v1h-1zM13 6h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM11 7h1v1h-1zM12 7h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM8 11h1v1h-1z"/>
+                  <path class="core" fill="transparent" d="M5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM10 7h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1z"/>
+                  <path class="contour" fill="var(--contour-color)" d="M4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM12 2h1v1h-1zM3 3h1v1h-1zM7 3h1v1h-1zM9 3h1v1h-1zM13 3h1v1h-1zM2 4h1v1h-1zM8 4h1v1h-1zM14 4h1v1h-1zM2 5h1v1h-1zM14 5h1v1h-1zM2 6h1v1h-1zM14 6h1v1h-1zM3 7h1v1h-1zM13 7h1v1h-1zM4 8h1v1h-1zM12 8h1v1h-1zM5 9h1v1h-1zM11 9h1v1h-1zM6 10h1v1h-1zM10 10h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM8 12h1v1h-1z"/>
+                </g>
+              </svg>
+              </button>
+              <button class="button card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card block">
+          <h2 class="card__title">2 спринт: Погоня за идеалом</h2>
+          <div class="card__image-container">
+            <img
+              class="card__image card__image_type_perfection"
+              src="./images/perfection.png"
+              alt="Флаг на вершине горы"
+              width="640"
+              height="640"
+            />
+            <p class="card__label" aria-hidden="true">Перфекционизм</p>
+          </div>
+          <div class="card__content">
+            <p class="card__text">На этом этапе вы уже достаточно разбирались в основах вёрстки, чтобы понять, как много ещё впереди. Вы могли попытаться погнаться за идеалом и понять, что он недостижим. А, может, вы вовсе и не подвержены перфекционизму и вместо того, чтобы сделать идеально, старались просто сделать.</p>
+            <p class="card__text">Хотелось, чтобы вёрстка совпала с макетом до пикселя. В какой-то момент стало ясно: понятный код и вовремя сданная работа важнее, чем ещё один час над отступом в два пикселя.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+              <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 15" width="34" height="30" shape-rendering="crispEdges" aria-hidden="true">
+                <path class="sparks" fill="var(--animation-fill-color)" d="M1 0h1v1h-1zM8 0h1v1h-1zM15 0h1v1h-1zM0 2h1v1h-1zM16 2h1v1h-1zM0 8h1v1h-1zM16 8h1v1h-1zM4 13h1v1h-1zM12 13h1v1h-1z"/>
+                <g class="heart">
+                  <path class="main-body" fill="transparent" d="M4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM12 6h1v1h-1zM13 6h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM11 7h1v1h-1zM12 7h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM8 11h1v1h-1z"/>
+                  <path class="core" fill="transparent" d="M5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM10 7h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1z"/>
+                  <path class="contour" fill="var(--contour-color)" d="M4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM12 2h1v1h-1zM3 3h1v1h-1zM7 3h1v1h-1zM9 3h1v1h-1zM13 3h1v1h-1zM2 4h1v1h-1zM8 4h1v1h-1zM14 4h1v1h-1zM2 5h1v1h-1zM14 5h1v1h-1zM2 6h1v1h-1zM14 6h1v1h-1zM3 7h1v1h-1zM13 7h1v1h-1zM4 8h1v1h-1zM12 8h1v1h-1zM5 9h1v1h-1zM11 9h1v1h-1zM6 10h1v1h-1zM10 10h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM8 12h1v1h-1z"/>
+                </g>
+              </svg>
+              </button>
+              <button class="button card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card block">
+          <h2 class="card__title">2 спринт: О тех, кто рядом</h2>
+          <div class="card__image-container">
+            <img
+              class="card__image card__image_type_together"
+              src="./images/together.png"
+              alt="Два человека держатся за руки"
+              width="640"
+              height="640"
+            />
+            <p class="card__label" aria-hidden="true">Поддержка</p>
+          </div>
+          <div class="card__content">
+            <p class="card__text">Всё это время вы были не одиноки (хотя, возможно, иногда и чувствовали, что одни против целого мира). Вас окружали одногруппники, команда сопровождения и просто близкие люди, которым можно пожаловаться, если очередной макет просто так не поддавался. Осваивать что-то новое легче, когда рядом есть единомышленники, не правда ли?</p>
+            <p class="card__text">Очень помогали одногруппники в чате: кто-то подсказывал решение, кто-то просто писал, что у него та же ошибка. Становилось спокойнее от мысли, что все мы идём одним путём.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+              <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 15" width="34" height="30" shape-rendering="crispEdges" aria-hidden="true">
+                <path class="sparks" fill="var(--animation-fill-color)" d="M1 0h1v1h-1zM8 0h1v1h-1zM15 0h1v1h-1zM0 2h1v1h-1zM16 2h1v1h-1zM0 8h1v1h-1zM16 8h1v1h-1zM4 13h1v1h-1zM12 13h1v1h-1z"/>
+                <g class="heart">
+                  <path class="main-body" fill="transparent" d="M4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM12 6h1v1h-1zM13 6h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM11 7h1v1h-1zM12 7h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM8 11h1v1h-1z"/>
+                  <path class="core" fill="transparent" d="M5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM10 7h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1z"/>
+                  <path class="contour" fill="var(--contour-color)" d="M4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM12 2h1v1h-1zM3 3h1v1h-1zM7 3h1v1h-1zM9 3h1v1h-1zM13 3h1v1h-1zM2 4h1v1h-1zM8 4h1v1h-1zM14 4h1v1h-1zM2 5h1v1h-1zM14 5h1v1h-1zM2 6h1v1h-1zM14 6h1v1h-1zM3 7h1v1h-1zM13 7h1v1h-1zM4 8h1v1h-1zM12 8h1v1h-1zM5 9h1v1h-1zM11 9h1v1h-1zM6 10h1v1h-1zM10 10h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM8 12h1v1h-1z"/>
+                </g>
+              </svg>
+              </button>
+              <button class="button card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card block">
+          <h2 class="card__title">3 спринт: Обходные стратегии</h2>
+          <div class="card__image-container">
+            <img
+              class="card__image card__image_type_detour"
+              src="./images/detour.png"
+              alt="Лестница, ведущая вверх"
+              width="640"
+              height="640"
+            />
+            <p class="card__label" aria-hidden="true">Смекалка</p>
+          </div>
+          <div class="card__content">
+            <p class="card__text">На этом курсе вы постоянно решали разные задачи. В какой-то момент вам могло показаться, что решения просто иссякли. Значит, пришло время посмотреть на задачу под другим углом.</p>
+            <p class="card__text">Когда решение не находилось, выручала пауза: прогулка, чай и свежий взгляд на код. Ещё помогало объяснять задачу вслух — часто ответ находился прямо посреди объяснения.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+              <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 15" width="34" height="30" shape-rendering="crispEdges" aria-hidden="true">
+                <path class="sparks" fill="var(--animation-fill-color)" d="M1 0h1v1h-1zM8 0h1v1h-1zM15 0h1v1h-1zM0 2h1v1h-1zM16 2h1v1h-1zM0 8h1v1h-1zM16 8h1v1h-1zM4 13h1v1h-1zM12 13h1v1h-1z"/>
+                <g class="heart">
+                  <path class="main-body" fill="transparent" d="M4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM12 6h1v1h-1zM13 6h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM11 7h1v1h-1zM12 7h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM8 11h1v1h-1z"/>
+                  <path class="core" fill="transparent" d="M5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM10 7h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1z"/>
+                  <path class="contour" fill="var(--contour-color)" d="M4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM12 2h1v1h-1zM3 3h1v1h-1zM7 3h1v1h-1zM9 3h1v1h-1zM13 3h1v1h-1zM2 4h1v1h-1zM8 4h1v1h-1zM14 4h1v1h-1zM2 5h1v1h-1zM14 5h1v1h-1zM2 6h1v1h-1zM14 6h1v1h-1zM3 7h1v1h-1zM13 7h1v1h-1zM4 8h1v1h-1zM12 8h1v1h-1zM5 9h1v1h-1zM11 9h1v1h-1zM6 10h1v1h-1zM10 10h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM8 12h1v1h-1z"/>
+                </g>
+              </svg>
+              </button>
+              <button class="button card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card block">
+          <h2 class="card__title">3 спринт: Когда опускаются руки</h2>
+          <div class="card__image-container">
+            <img
+              class="card__image card__image_type_hands-down"
+              src="./images/hands-down.png"
+              alt="Кружка с горячим чаем ночью"
+              width="640"
+              height="640"
+            />
+            <p class="card__label" aria-hidden="true">Усталость</p>
+          </div>
+          <div class="card__content">
+            <p class="card__text">Во время учёбы часто возникает чувство, когда не знаешь, за что хвататься. Вроде и проектную пора сдавать, и задачи хочется порешать, и в теории получше разобраться, и жизнь не забыть пожить. В такие моменты очень нужна концентрация. Вспомните, откуда вы её черпали.</p>
+            <p class="card__text">Бывали недели, когда учёба, работа и дела наваливались одновременно. Тогда спасало простое правило: хотя бы один урок в день. Даже маленький шаг лучше, чем остановка.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+              <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 15" width="34" height="30" shape-rendering="crispEdges" aria-hidden="true">
+                <path class="sparks" fill="var(--animation-fill-color)" d="M1 0h1v1h-1zM8 0h1v1h-1zM15 0h1v1h-1zM0 2h1v1h-1zM16 2h1v1h-1zM0 8h1v1h-1zM16 8h1v1h-1zM4 13h1v1h-1zM12 13h1v1h-1z"/>
+                <g class="heart">
+                  <path class="main-body" fill="transparent" d="M4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM12 6h1v1h-1zM13 6h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM11 7h1v1h-1zM12 7h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM8 11h1v1h-1z"/>
+                  <path class="core" fill="transparent" d="M5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM10 7h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1z"/>
+                  <path class="contour" fill="var(--contour-color)" d="M4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM12 2h1v1h-1zM3 3h1v1h-1zM7 3h1v1h-1zM9 3h1v1h-1zM13 3h1v1h-1zM2 4h1v1h-1zM8 4h1v1h-1zM14 4h1v1h-1zM2 5h1v1h-1zM14 5h1v1h-1zM2 6h1v1h-1zM14 6h1v1h-1zM3 7h1v1h-1zM13 7h1v1h-1zM4 8h1v1h-1zM12 8h1v1h-1zM5 9h1v1h-1zM11 9h1v1h-1zM6 10h1v1h-1zM10 10h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM8 12h1v1h-1z"/>
+                </g>
+              </svg>
+              </button>
+              <button class="button card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card block">
+          <h2 class="card__title">«Сейчас я здесь»</h2>
+          <div class="card__image-container">
+            <img
+              class="card__image card__image_type_here-and-now"
+              src="./images/here-and-now.png"
+              alt="Горящая лампочка на фоне заката"
+              width="640"
+              height="640"
+            />
+            <p class="card__label" aria-hidden="true">Гордость</p>
+          </div>
+          <div class="card__content">
+            <p class="card__text">Сейчас вы уже очень много знаете о вёрстке. Но это только начало. Во-первых, впереди ещё много материала про «красотищу». Во-вторых, с окончанием курса учёба не заканчивается. Вёрстка — это целый мир. И этот мир постоянно меняется. Познать его полностью не получится, но это тот случай, когда важен сам процесс познания. Ведь часто путь — и есть результат.</p>
+            <p class="card__text">Сейчас я умею верстать адаптивные страницы, работать с формами, анимациями и Git. Впереди JavaScript и новые проекты, и мне по-настоящему интересно, что получится дальше.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+              <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 15" width="34" height="30" shape-rendering="crispEdges" aria-hidden="true">
+                <path class="sparks" fill="var(--animation-fill-color)" d="M1 0h1v1h-1zM8 0h1v1h-1zM15 0h1v1h-1zM0 2h1v1h-1zM16 2h1v1h-1zM0 8h1v1h-1zM16 8h1v1h-1zM4 13h1v1h-1zM12 13h1v1h-1z"/>
+                <g class="heart">
+                  <path class="main-body" fill="transparent" d="M4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM12 6h1v1h-1zM13 6h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM11 7h1v1h-1zM12 7h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM8 11h1v1h-1z"/>
+                  <path class="core" fill="transparent" d="M5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM10 7h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1z"/>
+                  <path class="contour" fill="var(--contour-color)" d="M4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM12 2h1v1h-1zM3 3h1v1h-1zM7 3h1v1h-1zM9 3h1v1h-1zM13 3h1v1h-1zM2 4h1v1h-1zM8 4h1v1h-1zM14 4h1v1h-1zM2 5h1v1h-1zM14 5h1v1h-1zM2 6h1v1h-1zM14 6h1v1h-1zM3 7h1v1h-1zM13 7h1v1h-1zM4 8h1v1h-1zM12 8h1v1h-1zM5 9h1v1h-1zM11 9h1v1h-1zM6 10h1v1h-1zM10 10h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM8 12h1v1h-1z"/>
+                </g>
+              </svg>
+              </button>
+              <button class="button card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+      <button class="button save-button" type="button">
+        <svg class="button__icon" aria-hidden="true">
+          <use href="./svg/diskette.svg#diskette"></use>
+        </svg>
+        <span class="button__text">Сохранить на память</span>
+      </button>
+    </main>
+    <dialog class="dialog">
+      <svg class="dialog__icon" aria-hidden="true">
+        <use href="./svg/diskette.svg#diskette"></use>
+      </svg>
+      <p class="dialog__text">Вставьте дискету, чтобы продолжить</p>
+      <form class="dialog__form" method="dialog">
+        <button class="button dialog__button" type="submit">
+          <span class="button__text">OK</span>
+        </button>
+      </form>
+    </dialog>
     <script src="./scripts/like.js"></script>
+    <script src="./scripts/dialog.js"></script>
   </body>
 </html>
